@@ -1,3 +1,3 @@
 class Config {
-  static const String baseUrl = "http://192.168.40.167:3000";
+  static const String baseUrl = "https://backend-delivery-3.onrender.com";
 }
